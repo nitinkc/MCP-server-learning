@@ -1,0 +1,8 @@
+*~
+.DS_Store
+.venv/
+venv/
+site/
+__pycache__/
+src/basics/
+.idea/

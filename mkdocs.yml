@@ -1,0 +1,81 @@
+site_name: MCP Enterprise Learning Site
+site_description: Learn how to design, build, and operate an enterprise MCP server in Python.
+repo_name: mcp_enterprise_final
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: blue
+      accent: orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+
+markdown_extensions:
+  - abbr
+  - attr_list
+  - md_in_html
+  - footnotes
+  - def_list
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_css:
+  - css/extra.css
+
+extra_javascript:
+  - js/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+  - js/mermaid-init.js
+  - js/theme-toggle.js
+
+nav:
+  - Home: index.md
+  - Getting Started: GETTING_STARTED.md
+  - Introduction:
+      - Learning Path: 00-introduction/01-learning-path.md
+  - Fundamentals:
+      - Core Concepts: 01-fundamentals/01-core-concepts.md
+      - Key Principles: 01-fundamentals/02-key-principles.md
+  - Intermediate:
+      - Building Blocks: 02-intermediate/01-building-blocks.md
+      - Practical Applications: 02-intermediate/02-practical-applications.md
+  - Advanced:
+      - Advanced Patterns: 03-advanced/01-advanced-patterns.md
+      - Production Considerations: 03-advanced/02-production-considerations.md
+  - Reference:
+      - Quick Reference: reference/01-quick-reference.md
+      - Cheatsheet: reference/02-cheatsheet.md
+      - Interview Q and A: reference/03-interview-qa.md
+  - Legacy Tutorials:
+      - Architecture: tutorials/01_architecture.md
+      - Run Server: tutorials/02_run_server.md
+      - Tools: tutorials/03_tools.md
+      - LLM Routing: tutorials/04_llm_routing.md
+      - Memory and RAG: tutorials/05_memory_rag.md
+      - Observability: tutorials/06_observability.md
+      - Old Interview Questions: interview/questions.md
