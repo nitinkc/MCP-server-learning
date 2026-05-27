@@ -67,3 +67,6 @@ MCP consists of two layers:
 whast the transport type
 
 whats connection type
+
+[whats prompt, resources and tools in mcp](https://modelcontextprotocol.io/docs/learn/server-concepts#core-server-features)
+

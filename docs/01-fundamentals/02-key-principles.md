@@ -1,4 +1,4 @@
-# Key Principles
+ # Key Principles
 
 Enterprise MCP design is mostly about constraints, not clever prompts.
 
